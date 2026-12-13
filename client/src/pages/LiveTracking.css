@@ -1,0 +1,872 @@
+/* ========================================
+   BUSBUDDY AI - LIVE TRACKING PAGE
+======================================== */
+
+.live-tracking-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #172033;
+  font-family: Inter, Arial, sans-serif;
+  padding-bottom: 40px;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.tracking-header {
+  min-height: 90px;
+  padding: 18px 35px;
+  background: #ffffff;
+  border-bottom: 1px solid #e8edf5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.025);
+}
+
+.tracking-back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 1px solid #e0e7f0;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.tracking-back-button:hover {
+  background: #eff6ff;
+  color: #2563eb;
+  border-color: #bfdbfe;
+}
+
+.tracking-header-title {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex: 1;
+  justify-content: center;
+}
+
+.tracking-header-title > svg {
+  color: #2563eb;
+  flex-shrink: 0;
+}
+
+.tracking-header-title h1 {
+  margin: 0;
+  color: #172033;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.tracking-header-title p {
+  margin: 5px 0 0;
+  color: #8993a5;
+  font-size: 12px;
+}
+
+.tracking-connection {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 20px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
+.tracking-content {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+/* ========================================
+   SEARCH CARD
+======================================== */
+
+.tracking-search-card {
+  padding: 24px;
+  margin-bottom: 22px;
+  background: #ffffff;
+  border: 1px solid #e8edf5;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.025);
+}
+
+.tracking-search-card h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
+  color: #172033;
+  font-size: 18px;
+}
+
+.tracking-search-card h2 svg {
+  color: #2563eb;
+}
+
+.tracking-search-card form {
+  display: flex;
+  gap: 12px;
+}
+
+.tracking-search-card input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 15px;
+  border: 1px solid #dce3ed;
+  border-radius: 9px;
+  outline: none;
+  color: #172033;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.tracking-search-card input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.tracking-search-card input:disabled {
+  background: #f3f6fa;
+  cursor: not-allowed;
+}
+
+.tracking-search-card form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-width: 140px;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 9px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.tracking-search-card form button:hover {
+  background: #1d4ed8;
+}
+
+.tracking-search-card form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tracking-booking-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 15px 0 0;
+  color: #15803d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tracking-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+  padding: 13px 15px;
+  border: 1px solid #fecaca;
+  border-radius: 9px;
+  background: #fef2f2;
+  color: #b91c1c;
+  font-size: 13px;
+}
+
+/* ========================================
+   BUS INFORMATION
+======================================== */
+
+.tracking-bus-card {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  flex-wrap: wrap;
+  padding: 22px;
+  margin-bottom: 22px;
+  background: #ffffff;
+  border: 1px solid #e8edf5;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.025);
+}
+
+.tracking-bus-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 13px;
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.tracking-bus-card > div:nth-child(2) {
+  flex: 1;
+  min-width: 150px;
+}
+
+.tracking-bus-card > div:nth-child(2) span {
+  color: #8993a5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.tracking-bus-card h2 {
+  margin: 5px 0;
+  color: #172033;
+  font-size: 22px;
+}
+
+.tracking-bus-card p {
+  margin: 0;
+  color: #8993a5;
+  font-size: 13px;
+}
+
+.tracking-gps-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 14px;
+  border-radius: 20px;
+  background: #f1f5f9;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.tracking-gps-badge span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.gps-live {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.gps-delayed {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.gps-offline,
+.gps-no_signal {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* ========================================
+   ETA PREDICTION CARD
+======================================== */
+
+.eta-prediction-card {
+  min-width: 0;
+  padding: 25px;
+  margin: 22px 0;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.035);
+}
+
+.eta-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.eta-overline {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.eta-card-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 7px 0 0;
+  color: #172033;
+  font-size: 21px;
+}
+
+.eta-card-heading h2 svg {
+  color: #2563eb;
+}
+
+.eta-refresh-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  background: #eff6ff;
+  color: #2563eb;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.eta-refresh-button:hover {
+  background: #dbeafe;
+}
+
+.eta-refresh-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.eta-main-value {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 23px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #eff6ff, #e0edff);
+}
+
+.eta-main-value > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.eta-main-value span {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+}
+
+.eta-main-value > div:first-child strong {
+  color: #1d4ed8;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.eta-remaining {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  color: #2563eb;
+}
+
+.eta-remaining strong {
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.eta-remaining span {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+/* ETA ROUTE */
+
+.eta-route-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 23px 0;
+}
+
+.eta-route-info div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #374151;
+  font-size: 13px;
+  font-weight: 700;
+  min-width: 0;
+}
+
+.eta-route-info div svg {
+  flex-shrink: 0;
+  color: #2563eb;
+}
+
+.eta-route-info div span {
+  overflow-wrap: anywhere;
+}
+
+.eta-route-arrow {
+  color: #94a3b8;
+  font-size: 21px;
+}
+
+/* ETA DETAILS */
+
+.eta-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding-top: 20px;
+  border-top: 1px solid #e8edf5;
+}
+
+.eta-details-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.eta-details-grid span {
+  color: #8993a5;
+  font-size: 12px;
+}
+
+.eta-details-grid strong {
+  color: #172033;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.eta-disclaimer {
+  margin: 20px 0 0;
+  padding: 13px 15px;
+  border-radius: 9px;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* ETA LOADING */
+
+.eta-loading {
+  padding: 18px 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* ETA UNAVAILABLE */
+
+.eta-unavailable {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 20px;
+  border: 1px solid #fed7aa;
+  border-radius: 11px;
+  background: #fff7ed;
+  color: #9a3412;
+}
+
+.eta-unavailable p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.eta-unavailable span {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ========================================
+   GPS STATISTICS
+======================================== */
+
+.tracking-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+  margin: 22px 0;
+}
+
+.tracking-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e8edf5;
+  border-radius: 13px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.025);
+}
+
+.tracking-stat-card svg {
+  color: #2563eb;
+}
+
+.tracking-stat-card span {
+  color: #8993a5;
+  font-size: 11px;
+}
+
+.tracking-stat-card strong {
+  color: #172033;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+/* ========================================
+   MAP CARD
+======================================== */
+
+.tracking-map-card {
+  padding: 22px;
+  margin: 22px 0;
+  background: #ffffff;
+  border: 1px solid #e8edf5;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.025);
+}
+
+.tracking-map-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.tracking-map-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  color: #172033;
+  font-size: 18px;
+}
+
+.tracking-map-heading h2 svg {
+  color: #2563eb;
+}
+
+.tracking-map-heading span {
+  color: #8993a5;
+  font-size: 12px;
+}
+
+.tracking-map {
+  width: 100%;
+  height: 430px;
+  border-radius: 11px;
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* CUSTOM MAP MARKER */
+
+.bus-map-marker {
+  background: transparent;
+  border: none;
+}
+
+/* ========================================
+   LOCATION DETAILS
+======================================== */
+
+.tracking-location-details {
+  padding: 23px;
+  margin: 22px 0;
+  background: #ffffff;
+  border: 1px solid #e8edf5;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.025);
+}
+
+.tracking-location-details h2 {
+  margin: 0 0 15px;
+  color: #172033;
+  font-size: 18px;
+}
+
+.tracking-location-details > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 13px 0;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 13px;
+}
+
+.tracking-location-details > div:last-child {
+  border-bottom: none;
+}
+
+.tracking-location-details span {
+  color: #8993a5;
+}
+
+.tracking-location-details strong {
+  color: #172033;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* ========================================
+   EMPTY STATE
+======================================== */
+
+.tracking-empty {
+  padding: 65px 20px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 15px;
+  color: #64748b;
+}
+
+.tracking-empty svg {
+  color: #2563eb;
+}
+
+.tracking-empty h2 {
+  margin: 17px 0 9px;
+  color: #172033;
+  font-size: 21px;
+}
+
+.tracking-empty p {
+  max-width: 440px;
+  margin: 0 auto;
+  color: #8993a5;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+.tracking-spin {
+  animation: trackingSpin 1s linear infinite;
+}
+
+@keyframes trackingSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 1000px) {
+  .tracking-content {
+    padding: 24px;
+  }
+
+  .tracking-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tracking-map {
+    height: 380px;
+  }
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 650px) {
+  .tracking-header {
+    padding: 15px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .tracking-header-title {
+    order: -1;
+    flex: 1 1 100%;
+    justify-content: flex-start;
+  }
+
+  .tracking-header-title h1 {
+    font-size: 19px;
+  }
+
+  .tracking-header-title p {
+    font-size: 11px;
+  }
+
+  .tracking-back-button {
+    padding: 9px 12px;
+  }
+
+  .tracking-connection {
+    padding: 9px 11px;
+    font-size: 11px;
+  }
+
+  .tracking-content {
+    padding: 16px 12px;
+  }
+
+  .tracking-search-card,
+  .eta-prediction-card,
+  .tracking-map-card,
+  .tracking-location-details {
+    padding: 16px;
+  }
+
+  .tracking-search-card form {
+    flex-direction: column;
+  }
+
+  .tracking-search-card form button {
+    width: 100%;
+  }
+
+  .tracking-bus-card {
+    align-items: flex-start;
+    padding: 16px;
+  }
+
+  .tracking-bus-card > div:nth-child(2) {
+    flex: 1;
+  }
+
+  .tracking-gps-badge {
+    width: 100%;
+  }
+
+  .eta-card-heading h2 {
+    font-size: 18px;
+  }
+
+  .eta-main-value {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 17px;
+  }
+
+  .eta-main-value > div:first-child strong {
+    font-size: 30px;
+  }
+
+  .eta-remaining {
+    align-items: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .eta-remaining strong {
+    font-size: 19px;
+  }
+
+  .eta-route-info {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .eta-route-arrow {
+    display: none;
+  }
+
+  .eta-details-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .tracking-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .tracking-stat-card {
+    padding: 14px;
+    gap: 8px;
+  }
+
+  .tracking-stat-card strong {
+    font-size: 13px;
+  }
+
+  .tracking-map {
+    height: 320px;
+  }
+
+  .tracking-map-card {
+    padding: 14px;
+  }
+
+  .tracking-map-heading h2 {
+    font-size: 16px;
+  }
+
+  .tracking-location-details {
+    padding: 16px;
+  }
+}
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 380px) {
+  .tracking-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tracking-header-title h1 {
+    font-size: 17px;
+  }
+
+  .eta-main-value > div:first-child strong {
+    font-size: 26px;
+  }
+
+  .eta-card-heading h2 {
+    font-size: 16px;
+  }
+
+  .tracking-map {
+    height: 280px;
+  }
+}
